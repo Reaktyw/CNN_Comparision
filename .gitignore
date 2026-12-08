@@ -3,3 +3,9 @@ __pycache__/
 *.py[cod]
 .env
 .DS_Store
+data/
+accuracy_comparison.png
+fps_comparison.png
+latency_comparison.png
+peak_vram_comparison.png
+artifacts/
